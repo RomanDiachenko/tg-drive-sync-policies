@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tg-drive-sync</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+
+  <h1>tg-drive-sync</h1>
+  <p class="muted">A private, self-hosted Telegram bot that archives a group's media to Google Drive.</p>
+
+  <h2>What it does</h2>
+  <p>tg-drive-sync is a small bot that runs on its operator's own server. When photos, videos or
+    files are posted in one specific Telegram group, the bot saves a copy of each into a folder in
+    the operator's own Google Drive, sorted into monthly sub-folders.</p>
+
+  <h2>Google Drive access</h2>
+  <p>The app requests only the <code>https://www.googleapis.com/auth/drive.file</code> scope.
+    This lets it create a folder and upload files into it. It <strong>cannot</strong> see, read,
+    change or delete any other files in the Google Drive account.</p>
+
+  <h2>Who it is for</h2>
+  <p>This is a personal, non-commercial tool used by its operator for one family/friends group
+    chat. It is not offered as a public service, and there is no sign-up.</p>
+
+  <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+
+  <h1>Privacy Policy</h1>
+  <p class="muted">tg-drive-sync · Last updated: November 27, 2026</p>
+
+  <p>tg-drive-sync ("the app") is a personal, self-hosted bot operated by a single individual
+    ("the operator") for one Telegram group chat. This policy explains what data the app handles
+    and how.</p>
+
+  <h2>1. Data the app processes</h2>
+  <ul>
+    <li><strong>Telegram media</strong>: photos, videos, documents, animations, voice and video
+      messages posted in the one Telegram group the operator configured. Stickers and text
+      messages are not saved.</li>
+    <li><strong>Message metadata</strong>: the sender's display name, the time the message was
+      sent, the message ID and the caption. These are used to name files and describe them in
+      Google Drive.</li>
+    <li><strong>Google Drive access token</strong> for the operator's own Google account.</li>
+  </ul>
+
+  <h2>2. Google user data</h2>
+  <p>The app requests only the <code>drive.file</code> scope. With it, the app can only create
+    a folder and upload files into the operator's Google Drive, and access the files it created
+    itself. It cannot see or access any other files in the Google account. The app does not
+    read any other Google data (no Gmail, contacts, profile, or other files).</p>
+  <p>The use and transfer of information received from Google APIs by the app will adhere to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+    User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>3. How data is used</h2>
+  <p>Data is used for one purpose only: to save a copy of the group's media into the operator's
+    Google Drive. Data is not used for advertising, analytics, profiling or training of any
+    models, and is not sold.</p>
+
+  <h2>4. Storage and retention</h2>
+  <ul>
+    <li>Media files are stored temporarily on the operator's server only until they are uploaded
+      to Google Drive, and are then deleted from the server.</li>
+    <li>A small local database on the server keeps the upload queue (file names, message IDs,
+      upload status) to retry failed uploads and avoid duplicates.</li>
+    <li>Files uploaded to Google Drive stay there under the operator's control until the operator
+      deletes them.</li>
+  </ul>
+
+  <h2>5. Sharing</h2>
+  <p>Data is not shared with any third party. It is transmitted only between Telegram, the
+    operator's server, and Google Drive, over encrypted connections.</p>
+
+  <h2>6. Your choices</h2>
+  <ul>
+    <li>Members of the Telegram group can ask the operator to delete specific files from the
+      Google Drive archive.</li>
+    <li>The Google account owner can revoke the app's access at any time at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  </ul>
+
+  <h2>7. Changes</h2>
+  <p>If this policy changes, the updated version will be published on this page with a new
+    "Last updated" date.</p>
+
+  <h2>8. Contact</h2>
+  <p>Questions about this policy can be sent to the operator through
+    <a href="https://github.com/RomanDiachenko">GitHub</a>.</p>
+</main>
+</body>
+</html>
